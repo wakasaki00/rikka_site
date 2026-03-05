@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CONTACT | rikka inc.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="header__inner">
+    <a href="index.html" class="header__logo"><span>/</span>rikka</a>
+    <nav class="header__nav">
+      <a href="company.html">COMPANY</a>
+      <a href="service.html">SERVICE</a>
+      <a href="qa.html">Q&amp;A</a>
+      <a href="contact.html" class="is-active">CONTACT</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Page Header -->
+<div class="page-header">
+  <div class="page-header__inner">
+    <p class="page-header__label">Contact</p>
+    <h1 class="page-header__title">お問い合わせ</h1>
+  </div>
+</div>
+
+<!-- Form -->
+<section class="section" style="padding-top: 0;">
+  <div class="section__inner">
+    <p class="contact-intro">
+      ご相談やご質問など、下記フォームよりお気軽にご相談ください。<br>
+      折り返しご連絡させていただきます。
+    </p>
+
+    <form class="form" action="#" method="post">
+      <div class="form__group">
+        <div class="form__label-wrap">
+          <span class="form__badge form__badge--required">必須</span>
+          <label class="form__label" for="name">お名前</label>
+        </div>
+        <div class="form__input-wrap">
+          <input type="text" id="name" name="name" class="form__input" required>
+        </div>
+      </div>
+
+      <div class="form__group">
+        <div class="form__label-wrap">
+          <span class="form__badge form__badge--required">必須</span>
+          <label class="form__label" for="email">メールアドレス</label>
+        </div>
+        <div class="form__input-wrap">
+          <input type="email" id="email" name="email" class="form__input" required>
+        </div>
+      </div>
+
+      <div class="form__group">
+        <div class="form__label-wrap">
+          <span class="form__badge form__badge--optional">任意</span>
+          <label class="form__label" for="tel">電話番号</label>
+        </div>
+        <div class="form__input-wrap">
+          <input type="tel" id="tel" name="tel" class="form__input">
+        </div>
+      </div>
+
+      <div class="form__group">
+        <div class="form__label-wrap">
+          <span class="form__badge form__badge--required">必須</span>
+          <label class="form__label" for="subject">お問い合わせ内容（選択）</label>
+        </div>
+        <div class="form__input-wrap">
+          <select id="subject" name="subject" class="form__select" required>
+            <option value="" selected disabled>選択してください</option>
+            <option value="web">Webサイト制作について</option>
+            <option value="system">システム開発について</option>
+            <option value="design">グラフィックデザインについて</option>
+            <option value="other">その他</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form__group">
+        <div class="form__label-wrap">
+          <span class="form__badge form__badge--optional">任意</span>
+          <label class="form__label" for="detail">詳細</label>
+        </div>
+        <div class="form__input-wrap">
+          <textarea id="detail" name="detail" class="form__textarea"></textarea>
+        </div>
+      </div>
+
+      <div class="form__group">
+        <div class="form__label-wrap">
+          <span class="form__badge form__badge--optional">任意</span>
+          <span class="form__label">ファイル添付</span>
+        </div>
+        <div class="form__input-wrap">
+          <label class="form__file">
+            <input type="file" name="file" style="display:none;">
+            クリックしてファイルを選択
+          </label>
+        </div>
+      </div>
+
+      <div class="form__privacy">
+        <a href="#" class="form__privacy-link">プライバシーポリシーを開く</a>
+        <label class="form__checkbox">
+          <input type="checkbox" required>
+          プライバシーポリシーに同意する
+        </label>
+      </div>
+
+      <button type="submit" class="btn btn--primary btn--full">送信する</button>
+    </form>
+  </div>
+</section>
+
+<!-- Visual Band -->
+<section class="section" style="padding-top: 0; padding-bottom: 0;">
+  <div class="section__inner">
+    <div class="visual-band">
+      <img src="image/AdobeStock_1174526157.jpeg" alt="オフィスワーク" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer__inner">
+    <p class="footer__logo"><span>/</span>rikka</p>
+    <nav class="footer__nav">
+      <a href="company.html">COMPANY</a>
+      <a href="service.html">SERVICE</a>
+      <a href="qa.html">Q&amp;A</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+    <p class="footer__info">株式会社 rikka</p>
+    <p class="footer__info">営業時間 10:00-17:30</p>
+    <div class="footer__divider"></div>
+    <div class="footer__bottom">
+      <span>rikka Inc.</span>
+      <a href="#">Privacy Policy</a>
+      <a href="contact.html">Contact</a>
+      <span>&copy; 2026 rikka Inc.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
